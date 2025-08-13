@@ -1,0 +1,17 @@
+
+<suite name="Suite" parallel="tests">
+  <test thread-count="2" name="Test1">
+    <classes>
+      <class name="Actitimecustomer.TASKmodule"/>
+      <class name="Actitimecustomer.modificationcustomer"/>
+     
+    </classes>
+  </test> 
+   <test thread-count="2" name="Test1">
+    <classes>
+      
+     
+      <class name="Actitimecustomer.CreateAccount"/>
+    </classes>
+  </test> 
+</suite> 
